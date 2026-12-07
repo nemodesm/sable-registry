@@ -1,0 +1,2 @@
+Source: git@github.com:nemodesm/sable-test.git
+Description: Unit tests: named tests, parallel runs, filters
