@@ -1,0 +1,2 @@
+Source: git@github.com:nemodesm/getopts.git
+Description: A simple version of GNU's getopt_long for sable
